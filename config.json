@@ -1,11 +1,13 @@
 {
   "project": "Dragonfly Portuguese",
   "discipline": "Portuguese",
+  "disciplines": [
+    "Portuguese"
+  ],
+  "discipline_code": "por2",
   "volume": 2,
   "repository": "dragonfly-portuguese-2",
-  "previous_volume": "dragonfly-portuguese",
-  "active_until_full": "dragonfly-portuguese",
-  "next_volume": "dragonfly-portuguese-2",
+  "site_base": "https://andradepsa.github.io/dragonfly-portuguese-2",
   "central_source": "andradepsa/dragonfly",
   "limit_bytes": 1000000000
 }
